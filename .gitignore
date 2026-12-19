@@ -1,0 +1,7 @@
+# Solo se publica lo que la página necesita; todo lo demás queda en este computador.
+/*
+!/.gitignore
+!/index.html
+!/css/
+!/js/
+!/assets/
